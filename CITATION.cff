@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use GUARD in your research or engineering workflows, please cite it as below."
+type: software
+title: "GUARD: Physics-Informed Geomagnetic Storm (Dst) Forecasting"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/human1sh/GUARD"
+authors:
+  - family-names: Bhisikar
+    given-names: Himanshu Abhay
+    orcid: "https://orcid.org/0000-0001-9477-1057"
